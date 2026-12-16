@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This project has been upgraded to [Reflict Mod Manager](https://github.com/Acanixz/reflict-mod-manager). This repository will no longer accept new issues or PRs.
+
 # TS1-modloader
 
 ![TS1-modloader Image](src/assets/images/github_header.png)
